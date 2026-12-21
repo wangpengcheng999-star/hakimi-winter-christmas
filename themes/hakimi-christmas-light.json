@@ -1,0 +1,58 @@
+{
+  "id": "hakimi-christmas-light",
+  "label": "Hakimi Winter Christmas",
+  "mode": "light",
+  "seeds": {
+    "background": "#fffaf6",
+    "foreground": "#251a3d",
+    "primary": "#c72c54",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#6338ba",
+    "sidebar": "#f5f0fb",
+    "card": "#ffffffed",
+    "homeGlow": "#ffccd639",
+    "border": "#c9587a30",
+    "cardBorder": "#d4729252",
+    "link": "#b02858",
+    "success": "#1f7d58",
+    "warning": "#b56912",
+    "error": "#cc264a"
+  },
+  "syntax": {
+    "comment": "#7a6f96",
+    "punctuation": "#5c517e",
+    "property": "#6e3ec4",
+    "deleted": "#cc264a",
+    "inserted": "#1f7d58",
+    "tag": "#c72c54",
+    "constant": "#21749e",
+    "number": "#b55d18",
+    "string": "#247d5a",
+    "attrName": "#8c3cb8",
+    "builtin": "#385ec4",
+    "operator": "#5b4e7d",
+    "variable": "#2b1f4a",
+    "attrValue": "#1d7a64",
+    "keyword": "#b82852",
+    "function": "#3c58c8",
+    "className": "#9636a8",
+    "regex": "#b54c28"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-bg-light.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chatColumn": {
+      "src": "assets/hakimi-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

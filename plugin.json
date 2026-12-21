@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "hakimi-winter-christmas",
+  "displayName": "Hakimi Winter Christmas",
+  "version": "5.0.2",
+  "description": "Light and dark watercolor themes with falling snow, a twinkling tree and Hakimi playing above your chat box. 浅色与深色双主题，陪哈基米在初雪里追毛球、看极光。",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Paul"
+  },
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "christmas",
+    "winter",
+    "watercolor",
+    "anime",
+    "dark-mode",
+    "light-mode"
+  ],
+  "suggestedPrompts": [
+    "How do I apply Hakimi Winter Christmas in light mode?",
+    "如何预览哈基米的深色极光主题？",
+    "How do I reduce motion in the Hakimi theme?"
+  ]
+}
